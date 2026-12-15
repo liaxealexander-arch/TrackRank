@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrackRank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>TRACK<span>RANK</span></h1>
+
+  <div class="editor">
+    <label>Foto lagu</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <label>Nama lagu</label>
+    <input type="text" id="song" placeholder="Masukkan nama lagu">
+
+    <p><b>Pilih Rating:</b></p>
+    <div class="rating" id="rating"></div>
+
+    <button class="primary" id="update">
+      BUAT KARTU
+    </button>
+  </div>
+
+  <h3 class="preview-heading">PREVIEW KARTU 1:1</h3>
+
+  <div id="preview">
+    <h2>TRACK<span>RANK</span></h2>
+
+    <img id="cover" hidden>
+
+    <div id="songTitle">Nama Lagu</div>
+
+    <h3>RATE :</h3>
+
+    <div class="poster-ratings" id="posterRatings"></div>
+
+    <small>MY MUSIC COLLECTION</small>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
